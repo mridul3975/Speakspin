@@ -3,7 +3,7 @@ import { once } from 'node:events';
 import http from 'node:http';
 import { setTimeout as delay } from 'node:timers/promises';
 import { after, test } from 'node:test';
-import { io as connect } from '../frontend/node_modules/socket.io-client/build/esm/index.js';
+import { io as connect } from 'socket.io-client';
 import { initSocket } from './socket.js';
 
 // These integration checks exercise the deterministic local judge, never a paid API.
